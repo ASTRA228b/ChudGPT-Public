@@ -41,7 +41,7 @@ The renderer has no Node.js access. API requests cross a narrow IPC bridge and a
 
 ## Development
 
-Requirements: Node.js 20 or newer and npm 10 or newer.
+Requirements: Node.js 22.12 or newer and npm 10 or newer. The release workflow uses Node.js 22.
 
 ```powershell
 cd desktop
